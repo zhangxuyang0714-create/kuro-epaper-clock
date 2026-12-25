@@ -1,0 +1,27 @@
+# KURO Minimal-Dependency ESP-IDF 5.5.5 Configuration
+# ESP32-S3-PICO-1, XMC 8 MiB verified via flash_id.
+CONFIG_IDF_TARGET="esp32s3"
+CONFIG_ESPTOOLPY_FLASHMODE_QIO=y
+CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+
+# Zero Bluetooth, Zero Audio, Minimal RAM (no PSRAM required for 5KB 1-bit framebuffer)
+CONFIG_BT_ENABLED=n
+CONFIG_SPIRAM=n
+
+# Power management & sleep leakage workarounds
+CONFIG_ESP_SLEEP_FLASH_LEAKAGE_WORKAROUND=y
+CONFIG_ESP_SLEEP_RTC_BUS_ISO_WORKAROUND=y
+CONFIG_ESP_SLEEP_GPIO_RESET_WORKAROUND=y
+# Modern mobile browsers send >512B of headers on POST (Sec-CH-UA / Sec-Fetch / Referer)
+CONFIG_HTTPD_MAX_REQ_HDR_LEN=2048
+CONFIG_HTTPD_MAX_URI_LEN=1024
+# kuro_app_run_cycle + perform_safe_shutdown each hold a 5000B kuro_fb_t on stack
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=16384
+# Power optimization: lower active CPU clock (SPI/I2C/EPD wait dominated) & quiet bootloader logs
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_80=y
+CONFIG_BOOTLOADER_LOG_LEVEL_WARN=y
+
+CONFIG_COMPILER_OPTIMIZATION_SIZE=y
+CONFIG_LOG_DEFAULT_LEVEL_WARN=y
