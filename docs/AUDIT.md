@@ -6,7 +6,7 @@
 
 审计对象为公开源码、测试、构建配置和文档。公开版基于 3.1.1，包含隐私调整，和设备上原有的固件不保证逐字节一致。
 
-- 只导出所需源文件，使用独立 Git 历史和项目署名。排除设备镜像、NVS、个人配置、设备专用脚本、串口日志、诊断记录、私有交接材料及构建输出。文档图片由示例数据生成。
+- 只导出所需源文件，使用独立 Git 历史和项目署名。排除设备镜像、NVS、个人配置、设备专用脚本、串口日志、诊断记录、私有交接材料及构建输出。预览图由示例数据生成。另有六张实拍图，仅保留设备区域，移除照片元数据。
 - 新安装的默认坐标和 UTC 时差均为零。空白密码保留已保存的密码。配置 JSON 不返回网络名、密码、时区、坐标或时间服务器。移除了应用日志中的网络名称、IP、时区和服务器信息。
 - 设备端用 ESP-IDF 的随机数接口生成临时热点凭据和表单令牌。主机测试使用可重复的模拟值。设置网页要求浏览器不要缓存页面。
 - 本地验证通过 ESP-IDF 5.5.5 的 ESP32-S3 编译、18 组主机单元测试和 13 组模拟整机测试。检查了触摸区域、校时失败、低电保护、日历切换、显示刷新及配置导出。模拟测试不能代替实机检查。
@@ -21,7 +21,7 @@
 
 This review covers the published source, tests, build settings and documentation. The public tree contains privacy changes relative to 3.1.1 and is not expected to reproduce a previously installed image byte for byte.
 
-- The export starts with a new Git history and a project author. It excludes device images, NVS, personal settings, device-specific scripts, serial logs, diagnostic captures, private handoff notes and build output. Documentation images use synthetic inputs.
+- The export starts with a new Git history and a project author. It excludes device images, NVS, personal settings, device-specific scripts, serial logs, diagnostic captures, private handoff notes and build output. Rendered previews use synthetic inputs. Six additional device photos are cropped to the display area and stripped of metadata.
 - Fresh installs use zero coordinates and a zero UTC offset. An empty password preserves the stored value. Configuration JSON omits the SSID, password, offset, coordinates and time server. Application logging of network names, IP addresses, offsets and servers was removed.
 - Device builds use the ESP-IDF random number interface for temporary hotspot credentials and form tokens. Host tests use deterministic fixtures. The settings page requests no browser caching.
 - Local verification passed an ESP-IDF 5.5.5 build for ESP32-S3, 18 host unit suites and 13 simulated application scenarios. Coverage includes touch boundaries, failed sync, battery protection, calendar navigation, refresh behavior and settings export.

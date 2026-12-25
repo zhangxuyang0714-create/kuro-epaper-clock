@@ -8,7 +8,17 @@ A black cat watches the blossoms in spring and sits in the snow on winter nights
 
 Built for the **Waveshare ESP32-S3-Touch-ePaper-1.54** touch model (SKU 34211) with a 200 × 200 monochrome panel and 8 MiB of flash. This source distribution is based on KURO 3.1.1 and builds with ESP-IDF 5.5.5. The device uses a mix of Chinese and English labels.
 
+**[Download installer ZIP](https://github.com/zhangxuyang0714-create/kuro-epaper-clock/releases/download/v3.1.1/KURO-v3.1.1-install.zip)** · [USB guide](docs/INSTALL.md) · [v3.1.1 Release](https://github.com/zhangxuyang0714-create/kuro-epaper-clock/releases/tag/v3.1.1)
+
+Back up first. The ZIP skips NVS. The separate factory image clears Wi-Fi and other settings.
+
 ## Six screens
+
+Photos of a device running KURO 3.1.1 before the public build. Readings are examples.
+
+| ![Clock](docs/photos/clock.jpg) | ![Calendar](docs/photos/calendar.jpg) | ![Year progress](docs/photos/year.jpg) |
+| --- | --- |
+| ![Daylight](docs/photos/sun.jpg) | ![Room](docs/photos/room.jpg) | ![Status](docs/photos/status.jpg) |
 
 Press **BOOT** to advance and **PWR** to return to the clock. Hold PWR for about two seconds to start shutdown.
 

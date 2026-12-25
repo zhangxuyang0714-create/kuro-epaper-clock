@@ -6,9 +6,19 @@ KURO 是一台会随季节换画的桌面时钟。黑猫在春天看花，到了
 
 ![春夏秋冬的 KURO 时钟画面](docs/seasons.png)
 
-适用于 **Waveshare ESP32-S3-Touch-ePaper-1.54** 触摸版（SKU 34211），200 × 200 黑白屏，8 MiB Flash。基于 KURO 3.1.1，使用 ESP-IDF 5.5.5 构建。仓库提供源码，设备界面保留中英文混合设计。
+适用于 **Waveshare ESP32-S3-Touch-ePaper-1.54** 触摸版（SKU 34211），200 × 200 黑白屏，8 MiB Flash。基于 KURO 3.1.1，使用 ESP-IDF 5.5.5 构建。设备界面保留中英文混合设计。
+
+**[下载刷机包 ZIP](https://github.com/zhangxuyang0714-create/kuro-epaper-clock/releases/download/v3.1.1/KURO-v3.1.1-install.zip)** · [刷写说明](docs/INSTALL.md) · [v3.1.1 Release](https://github.com/zhangxuyang0714-create/kuro-epaper-clock/releases/tag/v3.1.1)
+
+请先备份。ZIP 分件刷写跳过 NVS。单独下载的 factory 合并镜像会清除 Wi-Fi 等设置。
 
 ## 六个页面
+
+以下为原设备运行 KURO 3.1.1 时的实拍，读数仅作示例。
+
+| ![时钟](docs/photos/clock.jpg) | ![月历](docs/photos/calendar.jpg) | ![年度进度](docs/photos/year.jpg) |
+| --- | --- |
+| ![日出日落](docs/photos/sun.jpg) | ![温湿度](docs/photos/room.jpg) | ![设备状态](docs/photos/status.jpg) |
 
 短按 **BOOT** 循环翻页，短按 **PWR** 回到时钟。长按 PWR 约两秒进入关机流程。
 
